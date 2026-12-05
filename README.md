@@ -1,5 +1,7 @@
 # Q7 Pipeline — Gestão de Follow-up e Funil de Leads
 
+> **Aplicação online:** [https://mvneves-dev.github.io/follow-up-automatico-de-leads/](https://mvneves-dev.github.io/follow-up-automatico-de-leads/)
+
 CRM local-first para controle de pipeline comercial em 6 etapas, priorização diária de follow-ups e disparo assistido de mensagens via WhatsApp sem perda de histórico.
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
